@@ -20,8 +20,15 @@
 
 <table>
 <tr>
-<td width="33%"><a href="https://zain-usmani10.github.io/work/interstellar.html"><img src="https://zain-usmani10.github.io/assets/img/inter_setup.jpg" alt="Interstellar: FPGA flight computer on a DE10-Lite"/></a><br/><sub><b>Interstellar</b> · FPGA flight computer</sub></td>
-<td width="33%"><a href="https://zain-usmani10.github.io/robotics.html"><img src="https://zain-usmani10.github.io/assets/img/depth_magma.jpg" alt="Monocular depth map"/></a><br/><sub><b>Vision Pipeline</b> · monocular depth → 3D point cloud</sub></td>
-<td width="33%"><a href="https://zain-usmani10.github.io/work/routescout.html"><img src="https://zain-usmani10.github.io/assets/img/rover_front.jpg" alt="Autonomous rover"/></a><br/><sub><b>RouteScout</b> · SLAM rover, built in 24 h</sub></td>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/work/interstellar.html"><img src="https://zain-usmani10.github.io/assets/img/inter_setup.jpg" alt="Interstellar: FPGA flight computer driving a VGA cockpit"/></a><br/><sub><b>Interstellar</b> · FPGA flight computer driving a VGA cockpit</sub></td>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/robotics.html"><img src="https://zain-usmani10.github.io/assets/img/pointcloud.jpg" alt="Vision Pipeline: one camera → depth → 3D point cloud"/></a><br/><sub><b>Vision Pipeline</b> · one camera → depth → 3D point cloud</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/work/interstellar.html"><img src="https://zain-usmani10.github.io/assets/img/inter_fpga_board.jpg" height="300" alt="DE10-Lite: Intel MAX 10 FPGA with an ESP32S3 serial bridge"/></a><br/><sub><b>DE10-Lite</b> · Intel MAX 10 FPGA with an ESP32S3 serial bridge</sub></td>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/work/interstellar.html"><img src="https://zain-usmani10.github.io/assets/img/inter_chip_planner.png" height="300" alt="Chip Planner: Interstellar placed on the MAX 10 by Quartus"/></a><br/><sub><b>Chip Planner</b> · Interstellar placed on the MAX 10 by Quartus</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/robotics.html"><img src="https://zain-usmani10.github.io/assets/img/depth_magma.jpg" alt="Monocular depth: metric depth from a single RGB frame"/></a><br/><sub><b>Monocular depth</b> · metric depth from a single RGB frame</sub></td>
+<td width="50%" valign="top"><a href="https://zain-usmani10.github.io/work/routescout.html"><img src="https://zain-usmani10.github.io/assets/img/rover_front.jpg" alt="RouteScout: SLAM rover, built in 24 h"/></a><br/><sub><b>RouteScout</b> · SLAM rover, built in 24 h</sub></td>
 </tr>
 </table>
